@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panthers Fan Survey</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            margin: 0;
+            background-color: #000000;
+            color: #FFFFFF;
+            text-align: center;
+        }
+
+        header {
+            background-color: #0085CA;
+            padding: 20px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+        }
+
+        header img {
+            width: 150px;
+            display: block;
+            margin: 0 auto;
+        }
+
+        header h1 {
+            margin: 10px 0 0 0;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        nav {
+            background-color: #111111;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: #0085CA;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 15px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: #FFFFFF;
+            text-decoration: underline;
+        }
+
+        main {
+            padding: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #1A1A1A;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,133,202,0.4);
+        }
+
+        h2 {
+            color: #0085CA;
+            border-bottom: 2px solid #0085CA;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        iframe {
+            display: block;
+            margin: 25px auto;
+            border: 3px solid #0085CA;
+            border-radius: 10px;
+            width: 560px;
+            height: 315px;
+            box-shadow: 0 0 15px rgba(0,133,202,0.6);
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 90%;
+            margin: 30px auto;
+            background-color: #111111;
+            color: #FFFFFF;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 0 10px rgba(0,133,202,0.5);
+        }
+
+        th, td {
+            border: 1px solid #0085CA;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #0085CA;
+            color: #FFFFFF;
+        }
+
+        form {
+            background-color: #111111;
+            color: #FFFFFF;
+            padding: 20px;
+            border-radius: 10px;
+            width: 90%;
+            max-width: 600px;
+            margin: 30px auto;
+            box-shadow: 0 0 10px rgba(0,133,202,0.5);
+            text-align: left;
+        }
+
+        label, select, textarea, input {
+            display: block;
+            width: 100%;
+            margin-top: 10px;
+            font-size: 16px;
+        }
+
+        select, input[type="text"], input[type="email"], textarea {
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #0085CA;
+            background-color: #1A1A1A;
+            color: #FFFFFF;
+        }
+
+        fieldset {
+            border: 2px solid #0085CA;
+            border-radius: 5px;
+            margin-top: 15px;
+            padding: 10px;
+        }
+
+        legend {
+            color: #0085CA;
+            font-weight: bold;
+        }
+
+        textarea {
+            height: 80px;
+        }
+
+        input[type="submit"], input[type="reset"] {
+            background-color: #0085CA;
+            color: #FFFFFF;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            margin-top: 15px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        input[type="submit"]:hover, input[type="reset"]:hover {
+            background-color: #FFFFFF;
+            color: #0085CA;
+        }
+
+        footer {
+            background-color: #111111;
+            color: #FFFFFF;
+            padding: 15px 0;
+            margin-top: 30px;
+            border-top: 3px solid #0085CA;
+        }
+
+        footer a {
+            color: #0085CA;
+            text-decoration: none;
+            font-weight: bold;
+            margin-left: 10px;
+        }
+
+        footer a:hover {
+            color: #FFFFFF;
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            iframe {
+                width: 100%;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="panther_logo.jpg" alt="Carolina Panthers Logo">
+        <h1>Carolina Panthers Fan Survey</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="players.html">Players</a>
+        <a href="survey.html">Survey</a>
+    </nav>
+
+    <main>
+        <h2>Share Your Panthers Pride!</h2>
+
+        <!-- Embedded YouTube Video -->
+        <iframe 
+            src="https://www.youtube.com/embed/a01sOcELbJY" 
+            title="Carolina Panthers Highlight Video" 
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+        </iframe>
+
+        <!-- Contact Info Table -->
+        <table>
+            <tr>
+                <th>Department</th>
+                <th>Email</th>
+                <th>Response Time</th>
+            </tr>
+            <tr>
+                <td>Fan Support</td>
+                <td>support@panthers.com</td>
+                <td>24 hours</td>
+            </tr>
+            <tr>
+                <td>Merchandise</td>
+                <td>shop@panthers.com</td>
+                <td>48 hours</td>
+            </tr>
+            <tr>
+                <td>Tickets</td>
+                <td>tickets@panthers.com</td>
+                <td>1–2 business days</td>
+            </tr>
+        </table>
+
+        <!-- Fan Survey Form -->
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="subject">What’s your favorite part of being a Panthers fan?</label>
+            <select id="subject" name="subject" required>
+                <option value="">--Choose an option--</option>
+                <option value="team">The Team</option>
+                <option value="games">The Games</option>
+                <option value="community">The Community</option>
+                <option value="merchandise">The Merchandise</option>
+            </select>
+
+            <fieldset>
+                <legend>Are you a Panthers Season Ticket Holder?</legend>
+                <label><input type="radio" name="season" value="yes"> Yes</label>
+                <label><input type="radio" name="season" value="no"> No</label>
+            </fieldset>
+
+            <label for="comments">Additional Comments:</label>
+            <textarea id="comments" name="comments" placeholder="Share your thoughts!"></textarea>
+
+            <input type="submit" value="Submit Survey">
+            <input type="reset" value="Reset Form">
+        </form>
+    </main>
+
+    <footer>
+        &copy; 2025 Carolina Panthers Fan Page | <a href="players.html">Players</a> | <a href="index.html">Home</a>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Panthers Players</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            margin: 0;
+            background-color: #000000;
+            color: #FFFFFF;
+            text-align: center;
+        }
+
+        header {
+            background-color: #0085CA;
+            padding: 20px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+        }
+
+        header img {
+            width: 150px;
+            display: block;
+            margin: 0 auto;
+        }
+
+        header h1 {
+            margin: 10px 0 0 0;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        nav {
+            background-color: #111111;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: #0085CA;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 15px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: #FFFFFF;
+            text-decoration: underline;
+        }
+
+        main {
+            padding: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #1A1A1A;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,133,202,0.4);
+        }
+
+        h2 {
+            color: #0085CA;
+            border-bottom: 2px solid #0085CA;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        /* Player card layout */
+        .player {
+            display: flex;
+            align-items: center;
+            background-color: #111111;
+            margin: 20px auto;
+            padding: 15px;
+            border-radius: 8px;
+            width: 90%;
+            text-align: left;
+            gap: 20px;
+        }
+
+        .player img {
+            width: 120px;
+            height: 120px;
+            border-radius: 8px;
+            object-fit: cover;
+            border: 2px solid #0085CA;
+        }
+
+        .player-info h3 {
+            color: #0085CA;
+            margin-bottom: 5px;
+        }
+
+        .player-info p {
+            margin: 0;
+            line-height: 1.5;
+        }
+
+        footer {
+            background-color: #111111;
+            color: #FFFFFF;
+            padding: 15px 0;
+            margin-top: 30px;
+            border-top: 3px solid #0085CA;
+        }
+
+        footer a {
+            color: #0085CA;
+            text-decoration: none;
+            font-weight: bold;
+            margin-left: 10px;
+        }
+
+        footer a:hover {
+            color: #FFFFFF;
+            text-decoration: underline;
+        }
+
+        /* Make layout responsive */
+        @media (max-width: 600px) {
+            .player {
+                flex-direction: column;
+                text-align: center;
+            }
+            .player img {
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="panther_logo.jpg" alt="Carolina Panthers Logo">
+        <h1>Panthers Players</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="players.html">Players</a>
+        <a href="survey.html">Survey</a>
+    </nav>
+
+    <main>
+        <h2>Star Players</h2>
+
+        <div class="player">
+            <img src="bryce_young.jpg" alt="Bryce Young">
+            <div class="player-info">
+                <h3>Bryce Young – Quarterback (QB)</h3>
+                <p>Bryce Young is the leader of the Panthers’ offense. As the quarterback, he calls plays, throws passes, and makes quick decisions under pressure to move the team down the field.</p>
+            </div>
+        </div>
+
+        <div class="player">
+            <img src="jaycee_horn.jpg" alt="Jaycee Horn">
+            <div class="player-info">
+                <h3>Jaycee Horn – Cornerback (CB)</h3>
+                <p>Jaycee Horn is a key part of the Panthers' defense. As a cornerback, his job is to cover wide receivers, defend passes, and make big plays to stop the opposing offense.</p>
+            </div>
+        </div>
+
+        <div class="player">
+            <img src="rico_dowdle.jpg" alt="Rico Dowdle">
+            <div class="player-info">
+                <h3>Rico Dowdle – Running Back (RB)</h3>
+                <p>Rico Dowdle helps drive the Panthers' offense on the ground. As a running back, he uses speed and agility to gain yards, score touchdowns, and keep the defense guessing.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2025 Carolina Panthers Fan Page | <a href="survey.html">Survey!</a>
+    </footer>
+</body>
+</html>
